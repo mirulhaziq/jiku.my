@@ -2,7 +2,7 @@
 
 Scam messages work because they rush you. By the time you wonder if one is real, you may have already tapped the link. Guidr gives people in Malaysia a place to check first.
 
-Guidr is a VERiQ product, built by a team. This page describes the product as a whole, not only my part.
+Guidr is a VERiQ product, and I am part of the VERiQ core team. My teammates designed and wrote the code. This page explains how their product works.
 
 ## How it works
 

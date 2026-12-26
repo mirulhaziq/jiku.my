@@ -89,7 +89,7 @@ export const FLAGSHIP_PROJECTS: Project[] = [
     impactHeadline: 'Play Store bound',
     impactContext: 'Founding-stage VERiQ product, in active build.',
     techStack: ['Flutter', 'Next.js', 'Firebase', 'Gemini'],
-    role: 'Mobile Full-Stack Developer on the VERiQ core team.',
+    role: 'Part of the VERiQ core team. My teammates wrote the code.',
     mockup: 'phone',
     category: 'venture',
     categoryLabel: 'Venture · VERiQ product',
