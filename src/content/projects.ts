@@ -141,9 +141,9 @@ export const MORE_PROJECTS: Project[] = [
     oneLiner: 'In development. A campus map to help people find places around UKM.',
     impact: 'In development. More than 300 campus places collected so far.',
     techStack: ['Next.js', 'TypeScript', 'Leaflet'],
-    role: 'My own project.',
+    role: 'Research Assistant.',
     mockup: 'laptop',
     category: 'venture',
-    categoryLabel: 'In development',
+    categoryLabel: 'Research · In development',
   },
 ];
