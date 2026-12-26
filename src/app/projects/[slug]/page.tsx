@@ -4,7 +4,9 @@ import type { Metadata } from 'next';
 import { FLAGSHIP_PROJECTS, MORE_PROJECTS } from '@/content/projects';
 import { Badge } from '@/components/Badge';
 import { InDevelopment } from '@/components/InDevelopment';
+import { MarkdownContent } from '@/components/MarkdownContent';
 import { ProjectImage } from '@/components/ProjectImage';
+import { getCaseStudy } from '@/lib/case-studies';
 
 const ALL = [...FLAGSHIP_PROJECTS, ...MORE_PROJECTS];
 
@@ -39,6 +41,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 export default function ProjectPage({ params }: { params: { slug: string } }) {
   const project = ALL.find((p) => p.slug === params.slug);
   if (!project) notFound();
+  const caseStudy = getCaseStudy(project.slug);
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-20 md:py-28">
@@ -76,7 +79,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         </div>
       </header>
 
-      <InDevelopment />
+      {caseStudy ? <MarkdownContent content={caseStudy} /> : <InDevelopment />}
     </main>
   );
 }
