@@ -31,7 +31,7 @@ export function Journey() {
       id="journey"
       kicker="Journey"
       title="What I have been up to"
-      intro="I graduated in software engineering from UKM in November 2026. I now work at GoViral Digital and build on the founding team at VERiQ. Working toward the AWS Solutions Architect Associate certification."
+      intro="I graduated in software engineering from UKM in November 2026. I now work at GoViral Digital and am part of the core team at VERiQ. Working toward the AWS Solutions Architect Associate certification."
     >
       <div className="space-y-14">
         {groups.map((group) => (
