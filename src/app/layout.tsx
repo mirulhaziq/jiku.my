@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     'Next.js portfolio',
     'VERiQ',
     'MyDID',
-    'Mobile Full-Stack Developer Malaysia',
   ],
   authors: [{ name: 'Amirul Haziq', url: 'https://jiku.my' }],
   creator: 'Amirul Haziq',
@@ -102,10 +101,9 @@ const PERSON_JSONLD = {
   alternateName: ['Amirul Haziq', 'Jiku'],
   url: 'https://jiku.my',
   image: 'https://jiku.my/face.webp',
-  jobTitle: 'Mobile Full-Stack Developer',
-  worksFor: [
-    { '@type': 'Organization', name: 'VERiQ', url: 'https://veriq.my' },
-  ],
+  jobTitle: 'Software Engineer',
+  worksFor: { '@type': 'Organization', name: 'GoViral Digital' },
+  memberOf: { '@type': 'Organization', name: 'VERiQ', url: 'https://veriq.my' },
   alumniOf: [
     {
       '@type': 'CollegeOrUniversity',

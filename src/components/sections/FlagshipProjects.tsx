@@ -27,7 +27,7 @@ export function FlagshipProjects() {
               <p className="text-xs uppercase tracking-widest text-muted font-semibold mb-1">
                 More projects
               </p>
-              <p className="text-sm text-muted">Smaller builds and side experiments.</p>
+              <p className="text-sm text-muted">Team products and other builds.</p>
             </div>
           </div>
           <ul className="divide-y divide-border rounded-card border border-border bg-card overflow-hidden">

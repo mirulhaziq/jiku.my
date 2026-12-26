@@ -82,34 +82,23 @@ export const FLAGSHIP_PROJECTS: Project[] = [
     categoryLabel: 'Hackathon',
   },
   {
-    slug: 'guidr',
-    title: 'Guidr',
-    oneLiner: 'A scam-investigation app in the VERiQ product suite, built to help Malaysians verify suspicious contacts and transactions.',
-    impact: 'Being prepared for the Google Play Store.',
-    impactHeadline: 'Play Store bound',
-    impactContext: 'Founding-stage VERiQ product, in active build.',
-    techStack: ['Flutter', 'Next.js', 'Firebase', 'Gemini'],
-    role: 'Part of the VERiQ core team. My teammates wrote the code.',
+    slug: 'cakapnbayar',
+    title: 'CAKAPnBAYAR',
+    oneLiner: 'A voice ordering app for restaurants that transcribes Malay and English in the same sentence.',
+    impact: 'Understands orders that mix both languages in one sentence. Also the base of my final year project.',
+    impactHeadline: 'Malay + English',
+    impactContext: 'Understands orders that mix both in one sentence. Also the base of my final year project.',
+    techStack: ['Next.js', 'Whisper ASR', 'Groq', 'Claude API'],
+    role: 'I built the app. It is also the base of my final year project.',
     mockup: 'phone',
-    category: 'venture',
-    categoryLabel: 'Venture · VERiQ product',
+    category: 'hackathon',
+    categoryLabel: 'Final year project · Hackathon',
   },
 ];
 
 // FST iPad Loan and KIZ Mobile moved to `src/content/work.ts` — they are
 // client engagements and live in the Work section, not More Projects.
 export const MORE_PROJECTS: Project[] = [
-  {
-    slug: 'cakapnbayar',
-    title: 'CAKAPnBAYAR',
-    oneLiner: 'A voice ordering app for restaurants that transcribes Malay and English in the same sentence.',
-    impact: 'Built at the Cursor and Anthropic hackathon. Validation runs in under three seconds.',
-    techStack: ['Next.js', 'Whisper ASR', 'Groq', 'Claude API'],
-    role: 'Hackathon build.',
-    mockup: 'phone',
-    category: 'hackathon',
-    categoryLabel: 'Hackathon',
-  },
   {
     slug: 'fyp-b40-finance',
     title: 'Voice Finance App for B40 Entrepreneurs',
@@ -131,5 +120,18 @@ export const MORE_PROJECTS: Project[] = [
     mockup: 'laptop',
     category: 'hackathon',
     categoryLabel: 'Hackathon',
+  },
+  {
+    slug: 'guidr',
+    title: 'Guidr',
+    oneLiner: 'A scam-investigation app in the VERiQ product suite, built to help Malaysians verify suspicious contacts and transactions.',
+    impact: 'Being prepared for the Google Play Store.',
+    impactHeadline: 'Play Store bound',
+    impactContext: 'Founding-stage VERiQ product, in active build.',
+    techStack: ['Flutter', 'Next.js', 'Firebase', 'Gemini'],
+    role: 'Part of the VERiQ core team. My teammates wrote the code.',
+    mockup: 'phone',
+    category: 'venture',
+    categoryLabel: 'Venture · VERiQ product',
   },
 ];
