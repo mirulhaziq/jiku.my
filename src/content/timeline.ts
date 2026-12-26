@@ -27,6 +27,7 @@ export const TIMELINE: TimelineEntry[] = [
   { date: 'Jun 2026 to now',   dateISO: '2026-06-10', title: 'Web Developer on the iPad loan system',                                 org: 'UKM Faculty of Science and Technology', kind: 'client' },
   { date: 'Jun 2026 to now',   dateISO: '2026-06-11', title: 'Mobile Developer, AR directions and sign translation',                 org: 'UKM Kolej Ibu Zain',          kind: 'client' },
   { date: 'Oct 2026 to now',   dateISO: '2026-10',    title: 'AI and Content Management Trainee',                                     org: 'GoViral Digital',             kind: 'job' },
+  { date: 'Nov 2026 to now',   dateISO: '2026-11',    title: 'Research Assistant, UKM Go',                                            org: 'Universiti Kebangsaan Malaysia', kind: 'job' },
   ...HACKATHON_WINS.map((h): TimelineEntry => ({
     date: formatHackathonDate(h.date),
     dateISO: h.date ?? '',
