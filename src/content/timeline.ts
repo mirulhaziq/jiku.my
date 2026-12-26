@@ -1,7 +1,10 @@
+import { HACKATHON_WINS, formatHackathonDate } from './hackathons';
+
 export type TimelineKind =
   | 'edu'          // formal education
   | 'award'        // hackathon placements, certifications, recognition
   | 'internship'   // internship roles
+  | 'job'          // employment
   | 'client'       // commissioned work delivered to an org
   | 'venture'      // founding / core-team startup roles
   | 'programme';   // programmes, bootcamps, cohort-based work
@@ -15,7 +18,7 @@ export type TimelineEntry = {
 };
 
 export const TIMELINE: TimelineEntry[] = [
-  { date: 'Oct 2022 to now',   dateISO: '2022-10',    title: 'Bachelor of Software Engineering (Information Systems)',                 org: 'UKM FTSM',                    kind: 'edu' },
+  { date: 'Oct 2022 to Nov 2026', dateISO: '2022-10',    title: 'Graduated: Bachelor of Software Engineering (Information Systems)',                 org: 'UKM FTSM',                    kind: 'edu' },
   { date: 'Jun to Aug 2025',   dateISO: '2025-06',    title: 'Software Engineering intern on the Summer Program',                     org: 'RHB Bank',                    kind: 'internship' },
   { date: 'Sept 2025',         dateISO: '2025-09',    title: 'Apple App Development with Swift Associate',                            org: 'Apple',                       kind: 'award' },
   { date: 'Mar to Aug 2026',   dateISO: '2026-03',    title: 'Industrial training on the MyDID and mBK integration POC',              org: 'RHB Bank, Group Digital',     kind: 'internship' },
@@ -23,6 +26,12 @@ export const TIMELINE: TimelineEntry[] = [
   { date: 'Jun 2026 to now',   dateISO: '2026-06-09', title: 'Mobile Full-Stack Developer on the founding team',                      org: 'VERiQ',                       kind: 'venture' },
   { date: 'Jun 2026 to now',   dateISO: '2026-06-10', title: 'Web Developer on the iPad loan system',                                 org: 'UKM Faculty of Science and Technology', kind: 'client' },
   { date: 'Jun 2026 to now',   dateISO: '2026-06-11', title: 'Mobile Developer on the student registration app',                     org: 'UKM Kolej Ibu Zain',          kind: 'client' },
-  { date: '22 Jun 2026',       dateISO: '2026-06-22', title: 'Second place at RHB MySiswa Brand Challenge for RHB GO',                org: 'RHB',                         kind: 'award' },
-  { date: '7 Jul 2026',        dateISO: '2026-07-07', title: 'Second place at Agents@RHB Hackathon for BAC',                          org: 'RHB',                         kind: 'award' },
+  { date: 'Oct 2026 to now',   dateISO: '2026-10',    title: 'AI and Content Management Trainee',                                     org: 'GoViral Digital',             kind: 'job' },
+  ...HACKATHON_WINS.map((h): TimelineEntry => ({
+    date: formatHackathonDate(h.date),
+    dateISO: h.date ?? '',
+    title: `${h.result} at ${h.event}${h.project ? ` for ${h.project}` : ''}`,
+    org: 'Hackathon',
+    kind: 'award',
+  })),
 ];

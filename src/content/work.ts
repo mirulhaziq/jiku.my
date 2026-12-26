@@ -1,4 +1,4 @@
-export type WorkKind = 'internship' | 'client';
+export type WorkKind = 'job' | 'internship' | 'client';
 
 export type WorkEntry = {
   slug: string;
@@ -21,6 +21,25 @@ export type WorkEntry = {
 };
 
 export const WORK: WorkEntry[] = [
+  {
+    slug: 'goviral',
+    employer: 'GoViral Digital',
+    employerShort: 'GV',
+    role: 'AI and Content Management Trainee',
+    dateRange: 'October 2026 to now',
+    dateISO: '2026-10',
+    location: 'Malaysia',
+    kind: 'job',
+    oneLiner: 'Building lead management tools and client websites with AI coding tools.',
+    bullets: [
+      'Develop and maintain a central lead management platform that brings together Meta and WhatsApp data.',
+      'Develop and deploy client websites from business requirements.',
+      'Built the GoViral website with GA4, Microsoft Clarity and Cloudflare Web Analytics.',
+    ],
+    impactHeadline: 'Leads in one place',
+    impactContext: 'Meta and WhatsApp leads consolidated to track advertising performance.',
+    techStack: ['AI coding tools', 'Meta', 'WhatsApp', 'GA4'],
+  },
   {
     slug: 'rhb-industrial',
     employer: 'RHB Bank, Group Digital',

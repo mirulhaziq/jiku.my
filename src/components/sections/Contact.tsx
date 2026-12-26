@@ -8,7 +8,7 @@ export function Contact() {
       bordered
       kicker="Contact"
       title="Get in touch"
-      intro={`${PROFILE.location}. Open to full-time software engineering roles focused on AI applications from September 2026. Email is the fastest way to reach me.`}
+      intro={`${PROFILE.location}. Open to full-time software engineering roles focused on AI applications. Email is the fastest way to reach me.`}
     >
       <div className="flex flex-wrap gap-3">
         <a

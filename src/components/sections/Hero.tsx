@@ -30,7 +30,7 @@ export function Hero() {
           </p>
           <p className="mt-3 text-base md:text-lg text-fg/80 max-w-2xl leading-relaxed">
             Actively looking for a full-time software engineering role focused on AI
-            applications, starting September 2026.
+            applications.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">

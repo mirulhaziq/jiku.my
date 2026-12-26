@@ -6,6 +6,7 @@ const KIND_META: Record<TimelineKind, { label: string; tint: string; icon: React
   edu:        { label: 'Education',   tint: 'bg-violet-500/15 text-violet-600 dark:text-violet-400',   icon: <CapIcon /> },
   award:      { label: 'Award',       tint: 'bg-amber-500/15 text-amber-600 dark:text-amber-400',      icon: <TrophyIcon /> },
   internship: { label: 'Internship',  tint: 'bg-blue-500/15 text-blue-600 dark:text-blue-400',         icon: <BriefcaseIcon /> },
+  job:        { label: 'Work',        tint: 'bg-blue-500/15 text-blue-600 dark:text-blue-400',         icon: <BriefcaseIcon /> },
   client:     { label: 'Client work', tint: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400', icon: <HandshakeIcon /> },
   venture:    { label: 'Venture',     tint: 'bg-pink-500/15 text-pink-600 dark:text-pink-400',         icon: <RocketIcon /> },
   programme:  { label: 'Programme',   tint: 'bg-cyan-500/15 text-cyan-600 dark:text-cyan-400',         icon: <BookIcon /> },
@@ -30,7 +31,7 @@ export function Journey() {
       id="journey"
       kicker="Journey"
       title="What I have been up to"
-      intro="I am a final-year software engineering student at UKM. Currently on industrial training at RHB Bank Group Digital and building on the founding team at VERiQ. Working toward the AWS Solutions Architect Associate certification."
+      intro="I graduated in software engineering from UKM in November 2026. I now work at GoViral Digital and build on the founding team at VERiQ. Working toward the AWS Solutions Architect Associate certification."
     >
       <div className="space-y-14">
         {groups.map((group) => (

@@ -12,7 +12,7 @@ import { SmoothScroll } from '@/components/SmoothScroll';
 import { ThemeProvider } from '@/components/ThemeProvider';
 
 const DESCRIPTION =
-  'Amirul Haziq is a final-year Software Engineering student at UKM, a former industrial trainee at RHB Bank Group Digital, and founding-team Mobile Full-Stack Developer at VERiQ. I build AI and fintech products for Southeast Asia. Open to full-time software engineering roles from September 2026.';
+  'Amirul Haziq is a Software Engineering graduate from UKM, a former industrial trainee at RHB Bank Group Digital, and founding-team Mobile Full-Stack Developer at VERiQ. I build AI and fintech products for Southeast Asia. Open to full-time software engineering roles.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://jiku.my'),

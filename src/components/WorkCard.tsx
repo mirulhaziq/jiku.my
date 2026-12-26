@@ -9,6 +9,11 @@ const KIND_META: Record<WorkKind, {
   tileBg: string;
   tileText: string;
 }> = {
+  job: {
+    label: 'Work',
+    tileBg: 'bg-blue-700',
+    tileText: 'text-white',
+  },
   internship: {
     label: 'Internship',
     tileBg: 'bg-blue-700',

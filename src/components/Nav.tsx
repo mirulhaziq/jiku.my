@@ -11,6 +11,7 @@ type NavLink = { href: string; label: string; id: string; icon: () => JSX.Elemen
 const LINKS: NavLink[] = [
   { href: '/#journey', label: 'Journey', id: 'journey', icon: JourneyIcon },
   { href: '/#work', label: 'Work', id: 'work', icon: WorkIcon },
+  { href: '/#hackathons', label: 'Hackathons', id: 'hackathons', icon: HackathonsIcon },
   { href: '/#projects', label: 'Projects', id: 'projects', icon: ProjectsIcon },
   { href: '/#roadmap', label: 'Roadmap', id: 'roadmap', icon: RoadmapIcon },
   { href: '/#blog', label: 'Blog', id: 'blog', icon: BlogIcon },
@@ -104,7 +105,7 @@ export function Nav() {
       <div
         ref={listRef}
         className={cn(
-          'relative flex items-center gap-1 rounded-full p-2',
+          'relative flex items-center gap-0.5 md:gap-1 rounded-full p-2',
           'bg-white/75 dark:bg-neutral-900/65',
           'backdrop-blur-2xl backdrop-saturate-150',
           'border border-white/50 dark:border-white/10',
@@ -135,7 +136,7 @@ export function Nav() {
               data-nav-id={link.id}
               className={cn(
                 'relative inline-flex items-center justify-center h-9 rounded-full transition-colors',
-                'w-11 md:w-auto px-0 md:px-4 text-sm font-medium',
+                'w-9 md:w-auto px-0 md:px-4 text-sm font-medium',
                 isActive
                   ? 'text-white dark:text-neutral-900'
                   : 'text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-neutral-100',
@@ -209,6 +210,14 @@ function WorkIcon() {
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={NAV_ICON_CLASS} aria-hidden="true">
       <rect x="3" y="7" width="18" height="13" rx="2" />
       <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18" />
+    </svg>
+  );
+}
+
+function HackathonsIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={NAV_ICON_CLASS} aria-hidden="true">
+      <path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 20h8" />
     </svg>
   );
 }
