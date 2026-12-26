@@ -134,4 +134,16 @@ export const MORE_PROJECTS: Project[] = [
     category: 'venture',
     categoryLabel: 'Venture · VERiQ product',
   },
+  // No file in content/case-studies on purpose: the page shows the "In development" placeholder.
+  {
+    slug: 'ukm-go',
+    title: 'UKM Go',
+    oneLiner: 'In development. A campus map to help people find places around UKM.',
+    impact: 'In development. More than 300 campus places collected so far.',
+    techStack: ['Next.js', 'TypeScript', 'Leaflet'],
+    role: 'My own project.',
+    mockup: 'laptop',
+    category: 'venture',
+    categoryLabel: 'In development',
+  },
 ];
