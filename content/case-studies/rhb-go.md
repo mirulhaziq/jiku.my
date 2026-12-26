@@ -27,7 +27,7 @@ The alternative is to load every merchant and work out distances in code. I used
 
 ### Put a hard limit on AI spending
 
-ADI ran on a $20 credit balance, and the chat was open to anyone. One spike could have used it all. So there are three limits: messages per minute for each visitor, messages per conversation, and total calls per day.
+ADI ran on a small prepaid balance, and the chat was open to anyone. One spike could have used it all. So there are three limits: messages per minute for each visitor, messages per conversation, and total calls per day.
 
 **The trade-off:** when the daily limit is reached, ADI stops answering. It shows a friendly message and the RHB phone number instead of an error.
 

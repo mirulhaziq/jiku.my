@@ -92,13 +92,13 @@ export const WORK: WorkEntry[] = [
     kind: 'client',
     oneLiner: 'iPad and shared learning room booking system for the Dean’s Office.',
     bullets: [
-      'Shipped a Supabase and PostgreSQL backend with magic-link auth and row-level security.',
+      'Shipped a Supabase and PostgreSQL backend with Google sign-in and row-level security.',
       'Prevented double-bookings at the database level using a PostgreSQL exclusion constraint.',
       'Delivered a working MVP and demoed it to faculty stakeholders.',
     ],
     impactHeadline: 'Zero double-bookings',
     impactContext: 'A PostgreSQL exclusion constraint guarantees it at the database level.',
-    techStack: ['Supabase', 'PostgreSQL', 'Magic-link auth'],
+    techStack: ['Supabase', 'PostgreSQL', 'Google sign-in'],
   },
   {
     slug: 'rhb-summer-2025',

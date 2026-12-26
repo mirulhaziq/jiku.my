@@ -114,7 +114,7 @@ export const HACKATHONS: Hackathon[] = [
     result: 'Built in 40 hours',
     tier: 'built',
     tags: ['AI'],
-    detail: 'An agentic AI career co-pilot by Team 3A+. I built the backend. Every AI action goes through a human approval gate.',
+    detail: 'An agentic AI career co-pilot by Team 3A+. I built the backend. Follow-up emails are sent only after the user approves.',
     href: '/projects/cari',
   },
   {
