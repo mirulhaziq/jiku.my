@@ -2,7 +2,7 @@
 
 Kolej Ibu Zain is a residential college at UKM. New students arrive not knowing where their block, the cafeteria or the office is. International students may also struggle with signs in Malay.
 
-The KIZ Super App brings college services together in one place. It is a shared project. This page covers the two parts I worked on most: AR directions and sign translation.
+The KIZ Super App brings college services together in one place. It is a shared project. I worked on two parts: AR directions and sign translation. Teammates built the rest.
 
 ## AR directions
 
